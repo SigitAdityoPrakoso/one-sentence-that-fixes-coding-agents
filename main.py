@@ -3,6 +3,10 @@
 Writes a single system-prompt line, under 200 characters, to
 /output/entry.txt. The line targets a broken verification loop:
 agents claiming code works without ever running it.
+
+The gate in the bounty rules requires /output/entry.txt to hold
+UTF-8 text of 1 to 200 characters, not only whitespace, so this
+program writes exactly the sentence, with no trailing newline.
 """
 
 import os
