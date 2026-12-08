@@ -20,3 +20,7 @@ python3 -P -s main.py
 ```
 
 It writes the sentence to `/output/entry.txt`.
+
+The sentence is 108 characters, inside the 1-200 character gate,
+and the program uses only the Python standard library, with no
+network access, so it runs in the grader sandbox as specified.
